@@ -7,7 +7,7 @@ const privKey = nip19.decode(
 ).data;
 
 const created_at = DateTime.fromISO(
-  "2024-01-01T00:00:00+09:00"
+  "2027-01-01T00:00:00+09:00"
 ).toUnixInteger();
 const event = finalizeEvent(
   {
